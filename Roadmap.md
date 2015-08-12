@@ -15,4 +15,4 @@ Doing a **3.0.0** (without the RC) release to allow people to stay on ~3.0. 3.0 
 
 **Backward compatibility breaking release!**
 
-Far future, probably in ~12 month as of today 2015-08-05, **will drop the old listeners and other legacy code** but should **provide as much BC as possible** through the new listeners.
+Far future, probably in ~12 month as of today 2015-08-05, **will** drop the old listeners and other legacy code but **should** provide as much BC as possible through the new listeners. But expect BC breaking changes!
