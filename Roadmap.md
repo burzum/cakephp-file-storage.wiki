@@ -16,3 +16,5 @@ Doing a **3.0.0** (without the RC) release to allow people to stay on ~3.0. 3.0 
 **Backward compatibility breaking release!**
 
 Far future, probably in ~12 month as of today 2015-08-05, **will** drop the old listeners and other legacy code but **should** provide as much BC as possible through the new listeners. But expect BC breaking changes!
+
+* Switch the StorageManager inplementation to a [separate repository](https://github.com/burzum/storage) that will feature the Flysystem lib besides Gaufrette as well so that people can pick the one underlying storage lib they like.
