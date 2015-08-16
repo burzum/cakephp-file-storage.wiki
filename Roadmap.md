@@ -2,16 +2,16 @@
 
 Here is the rough plan for the next few upcoming releases:
 
-## 3.0
+## 1.0
 
-Doing a **3.0.0** (without the RC) release to allow people to stay on ~3.0. 3.0 will be immediately followed by the 3.1.0 release.
+Doing a **1.0.0** (without the RC) release to allow people to stay on ~3.0. 3.0 will be immediately followed by the 1.1.0 release.
 
-## 3.1.0
+## 1.1.0
 
-* Merging the event overhaul and doing a **3.1.0-RC** release. People can upgrade by switching to ~3.1. Waiting for feedback.
-* Releasing **3.1.0** when the RC feedback was OK.
+* Merging the event overhaul and doing a **1.1.0-RC** release. People can upgrade by switching to ~3.1. Waiting for feedback.
+* Releasing **1.1.0** when the RC feedback was OK.
 
-## 4.0.0
+## 2.0.0
 
 **Backward compatibility breaking release!**
 
