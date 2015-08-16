@@ -18,3 +18,9 @@ Doing a **1.0.0** (without the RC) release to allow people to stay on ~3.0. 3.0 
 Far future, probably in ~12 month as of today 2015-08-05, **will** drop the old listeners and other legacy code but **should** provide as much BC as possible through the new listeners. But expect BC breaking changes!
 
 * Switch the StorageManager inplementation to a [separate repository](https://github.com/burzum/storage) that will feature the Flysystem lib besides Gaufrette as well so that people can pick the one underlying storage lib they like. This refers to [#56](https://github.com/burzum/cakephp-file-storage/issues/56)
+
+# Previous Releases
+
+## 0.x
+
+Old CakePHP 2.x version of the plugin.
