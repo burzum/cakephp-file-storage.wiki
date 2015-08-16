@@ -4,7 +4,7 @@ Here is the rough plan for the next few upcoming releases:
 
 ## 1.0
 
-Doing a **1.0.0** (without the RC) release to allow people to stay on ~3.0. 3.0 will be immediately followed by the 1.1.0 release.
+Doing a **1.0.0** (without the RC) release to allow people to stay on ~1.0. 1.0 will be immediately followed by the 1.1.0 release.
 
 ## 1.1.0
 
