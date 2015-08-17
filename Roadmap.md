@@ -21,6 +21,10 @@ Doing a **1.0.0** (without the RC) release to allow people to stay on ~1.0. 1.0 
 
 Far future, probably in ~12 month as of today 2015-08-05, **will** drop the old listeners and other legacy code but **should** provide as much BC as possible through the new listeners. But expect BC breaking changes!
 
+- [ ] Change `record` in the event options to`entity` to match Cake3s naming 
+- [ ] Remove the old listeners /src/Event/
+- [ ] Remove the lib folder /src/Lib/
+
 # Previous Releases
 
 ## 0.x
