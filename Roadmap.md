@@ -24,6 +24,7 @@ Far future, probably in ~12 month as of today 2015-08-05, **will** drop the old 
 - [ ] Change `record` in the event options to`entity` to match Cake3s naming 
 - [ ] Remove the old listeners /src/Event/
 - [ ] Remove the lib folder /src/Lib/
+- [ ] Simplify the ImageHelper to reflect the changes from the 1.1.0 branch but keep it because of the fallback functionality
 - [ ] Remove the deprecated event `FileStorage.ImageHelper.imagePath`, it has already been replaced by `ImageVersion.getVersions`
 
 # Previous Releases
