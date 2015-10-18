@@ -2,11 +2,7 @@
 
 Here is the rough plan for the next few upcoming releases:
 
-## 1.0
-
-Doing a **1.0.0** (without the RC) release to allow people to stay on ~1.0. 1.0 will be immediately followed by the 1.1.0 release.
-
-## 1.1.0
+## 1.1.0 (currently in beta)
 
 * Merging the event overhaul and doing a **1.1.0-RC** release. People can upgrade by switching to ~3.1. Waiting for feedback.
 * Releasing **1.1.0** when the RC feedback was OK.
@@ -29,6 +25,10 @@ Far future, probably in ~12 month as of today 2015-08-05, **will** drop the old 
 - [ ] *Might* use the silly PSR-2 aka "spaces!!!!" standard
 
 # Previous Releases
+
+## 1.0.x
+
+Cake3 version of the plugin has been released.
 
 ## 0.x
 
