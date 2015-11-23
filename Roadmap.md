@@ -2,7 +2,7 @@
 
 Here is the rough plan for the next few upcoming releases:
 
-## 1.1.0 (currently in beta)
+## 1.1.0 (Release Candidate 1)
 
 * Merging the event overhaul and doing a **1.1.0-RC** release. People can upgrade by switching to ~3.1. Waiting for feedback.
 * Releasing **1.1.0** when the RC feedback was OK.
