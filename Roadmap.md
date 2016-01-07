@@ -18,6 +18,8 @@ Here is the rough plan for the next few upcoming releases:
 Far future, probably in ~12 month as of today 2015-08-05, **will** drop the old listeners and other legacy code but **should** provide as much BC as possible through the new listeners. But expect BC breaking changes!
 
 - [ ] Change `record` in the event options to`entity` to match Cake3s naming 
+- [ ] Change the table field `adapter` to `storage_config` or something else that describes it better
+- [ ] Maybe add a `path_builder` field, but then we need the config as well to be stored somewhere...
 - [ ] Remove the old listeners /src/Event/
 - [ ] Remove the lib folder /src/Lib/
 - [ ] Simplify the ImageHelper to reflect the changes from the 1.1.0 branch but keep it because of the fallback functionality
