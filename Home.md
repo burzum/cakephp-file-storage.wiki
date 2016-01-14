@@ -1,1 +1,1 @@
-Welcome to the cakephp-file-storage wiki!
+See the roadmap https://github.com/burzum/cakephp-file-storage/wiki/Roadmap
