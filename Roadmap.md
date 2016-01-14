@@ -12,6 +12,7 @@ Here is the rough plan for the next few upcoming releases:
 
 Far future, probably in ~12 month as of today 2015-08-05, **will** drop the old listeners and other legacy code but **should** provide as much BC as possible through the new listeners. But expect BC breaking changes!
 
+- [ ] Overhaul the still not so nice way image processing is handled, use the `FileStorage.afterStoreFile` and `FileStorage.afterDeleteFile` events to handle such scenarios from now on. The events are already there since 1.1.3 but time to inject the logic there if possible.
 - [ ] Abstract file pre- and post-processing better so that the image/video/whatever-processing can be better decoupled. Maybe add an event afterFileSaving or afterFileStore() for that.
 - [ ] Change `record` in the event options to`entity` to match Cake3s naming 
 - [ ] Change the table field `adapter` to `storage_config` or something else that describes it better
