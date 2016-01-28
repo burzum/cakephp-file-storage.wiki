@@ -4,7 +4,9 @@ Here is the rough plan for the next few upcoming releases:
 
 ## 1.2.0
 
-* Switch the StorageManager inplementation to a [separate repository](https://github.com/burzum/storage-factory) that will feature the Flysystem lib besides Gaufrette as well so that people can pick the one underlying storage lib they like. This refers to [#56](https://github.com/burzum/cakephp-file-storage/issues/56)
+* <strike>Switch the StorageManager inplementation to a [separate repository](https://github.com/burzum/storage-factory) that will feature the Flysystem lib besides Gaufrette as well so that people can pick the one underlying storage lib they like. This refers to [#56](https://github.com/burzum/cakephp-file-storage/issues/56)</strike> 
+
+Skipped due the lack of time to implement a feature that is mostly opinionated about the underlying library Gaufrette vs Flysystem. Actually both work just fine. The basic support for Flysystem is already implemented in this repository https://github.com/burzum/storage-factory. If *somebody* - not me - wants to finish and integrate it with FileStorage you're welcome!
 
 ## 2.0.0
 
